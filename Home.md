@@ -1,7 +1,4 @@
-## Largo Project v 0.4
+# Welcome To Largo!
+To learn more about Largo and it's impact on journalism, check out [Sites Using Largo](https://github.com/INN/largo/wiki/Sites-Using-Largo)
 
-**This documentation is currently a work in progress.** Please notify us with any issues by filing an issue on [INN/Largo-docs](https://github.com/INN/Largo-docs). 
-
-If you would like to contribute to this wiki, see [[Contributing to this wiki]]. 
-
-A list of articles is available in the sidebar. 
+`NOTE:` The current wiki documentation is _very_ out of date. Please disregard this and use the documentation in the theme repo (for now). If you'd like to help us get the wiki up to date, join in [here](https://github.com/INN/largo/issues/1456).
