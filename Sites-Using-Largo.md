@@ -1,3 +1,9 @@
+Largo helps journalists deliver the news all over the US and abroad. Below you'll find a map and information for the sites we know about that are using Largo.
+
+_If you're using Largo and would like your site added to this list, please contact us at https://labs.inn.org/contact/_
+
+![Sites Using Largo - Updated August 2017](https://inn.org/wp-content/uploads/2017/08/Sites-Using-Largo-August-2017.png)
+
 ## AL
 * http://birminghamwatch.org/
 ## CA
