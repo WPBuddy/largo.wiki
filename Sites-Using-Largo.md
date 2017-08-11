@@ -76,5 +76,6 @@ _If you're using Largo and would like your site added to this list, please conta
 * http://www.the109.org/
 ## VT
 * http://www.vermontpressbureau.com
+* http://vprarchive.vpr.net/
 ## WY
 * http://www.yellowstonegate.com/
