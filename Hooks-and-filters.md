@@ -1,5 +1,4 @@
-Homepage template filters
--------------------------
+**Homepage template filters**
 
 **filter: largo_homepage_feature_stories_list_maximum**
 
@@ -31,8 +30,7 @@ filter: **largo_homepage_topstories_post_count**
 
     This is used in the query for the list of posts in the "Homepage Featured" taxonomy. If more than 3 posts are found, they will display under a "More Headlines" heading, just as headline links.
 
-Other filters and actions
--------------------------
+**Other filters and actions**
 
 filter: **largo_additional_networks**
 
