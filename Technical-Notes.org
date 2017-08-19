@@ -8,7 +8,7 @@ Many of Largo's core functions are pluggable so you can write your own version o
 
 You can read up on how that works in the [[http://codex.wordpress.org/Child_Themes][WordPress codex section about child themes ]]
 
-See: `Function Reference <../api/index.html>`_.
+See: [[../api/index.html][Function Reference ]].
 
 ** Theme Options and the Options Framework
 
