@@ -1,49 +1,49 @@
-archive.php
-feed-mailchimp.php
-functions.php
-options.php
-homepages/homepage.php
-homepages/layouts/HomepageSingleWithSeriesStories.php
-homepages/zones/zones.php
-inc/ajax-functions.php
-inc/avatars.php
-inc/byline_class.php
-inc/conditionals.php
-inc/custom-feeds.php
-inc/custom-less-variables.php
-inc/deprecated.php
-inc/editor.php
-inc/enqueue.php
-inc/featured-content.php
-inc/featured-media.php
-inc/header-footer.php
-inc/helpers.php
-inc/images.php
-inc/metabox-api.php
-inc/nav-menus.php
-inc/post-metaboxes.php
-inc/post-social.php
-inc/post-tags.php
-inc/post-templates.php
-inc/related-content.php
-inc/sidebars.php
-inc/taxonomies.php
-inc/term-icons.php
-inc/term-meta.php
-inc/term-sidebars.php
-inc/update.php
-inc/users.php
-inc/verify.php
-inc/widgets.php
-inc/avatars/functions.php
-inc/customizer/customizer.php
-inc/widgets/largo-author-bio.php
-inc/widgets/largo-facebook.php
-inc/widgets/largo-image-widget.php
-inc/widgets/largo-post-series-links.php
-inc/widgets/largo-recent-comments.php
-inc/widgets/largo-recent-posts.php
-inc/widgets/largo-taxonomy-list.php
-inc/widgets/largo-twitter.php
-inc/wp-taxonomy-landing/functions/cftl-admin.php
-inc/wp-taxonomy-landing/functions/cftl-series-order.php
+* archive.php
+* feed-mailchimp.php
+* functions.php
+* options.php
+* homepages/homepage.php
+* homepages/layouts/HomepageSingleWithSeriesStories.php
+* homepages/zones/zones.php
+* inc/ajax-functions.php
+* inc/avatars.php
+* inc/byline_class.php
+* inc/conditionals.php
+* inc/custom-feeds.php
+* inc/custom-less-variables.php
+* inc/deprecated.php
+* inc/editor.php
+* inc/enqueue.php
+* inc/featured-content.php
+* inc/featured-media.php
+* inc/header-footer.php
+* inc/helpers.php
+* inc/images.php
+* inc/metabox-api.php
+* inc/nav-menus.php
+* inc/post-metaboxes.php
+* inc/post-social.php
+* inc/post-tags.php
+* inc/post-templates.php
+* inc/related-content.php
+* inc/sidebars.php
+* inc/taxonomies.php
+* inc/term-icons.php
+* inc/term-meta.php
+* inc/term-sidebars.php
+* inc/update.php
+* inc/users.php
+* inc/verify.php
+* inc/widgets.php
+* inc/avatars/functions.php
+* inc/customizer/customizer.php
+* inc/widgets/largo-author-bio.php
+* inc/widgets/largo-facebook.php
+* inc/widgets/largo-image-widget.php
+* inc/widgets/largo-post-series-links.php
+* inc/widgets/largo-recent-comments.php
+* inc/widgets/largo-recent-posts.php
+* inc/widgets/largo-taxonomy-list.php
+* inc/widgets/largo-twitter.php
+* inc/wp-taxonomy-landing/functions/cftl-admin.php
+* inc/wp-taxonomy-landing/functions/cftl-series-order.php
