@@ -1,6 +1,6 @@
-- [[For Developers]]:
-	- [[Overview]]
-        - [[Setting up a development environment]]
+- [[Overview]]:
+	- [[Setting up a development environment]]
+        
 
 -----------
 
