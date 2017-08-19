@@ -13,4 +13,4 @@ Cheatsheets
 - Matt Waite: https://github.com/mattwaite/JOUR491-News-Applications/blob/master/Helpers/terminal_cheat_sheet.md
 - Journalist's Guide to the command line: https://github.com/chrislkeller/nicar15-command-line-basics (Contains many links to more tools and tutorials)
 - GitHub 201: https://github.com/githubteacher/nicar-2015
-- GitHub Training's cheatsheet: https://training.github.com/kit/downloads/github-git-cheat-sheet
+- GitHub Training's cheatsheet: https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf
