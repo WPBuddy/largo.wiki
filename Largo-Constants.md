@@ -1,6 +1,3 @@
-Largo Constants
-===============
-
 The image constants
 -------------------
 
