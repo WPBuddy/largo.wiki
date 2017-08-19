@@ -25,43 +25,48 @@ For more information about how Largo handles image sizes, see `Image Sizes <imag
 The other constants
 -------------------
 
-.. php:const:: LARGO_DEBUG
+### _constant_ LARGO_DEBUG
 
-	``LARGO_DEBUG`` should be set to ``true`` in development environments. It controls many behaviors:
+`LARGO_DEBUG` should be set to `true` in development environments. It controls many behaviors:
 
-	- in ``inc/enqueue.php``, ``LARGO_DEBUG`` controls whether or not minified versions of the following files are used:
-		- ``css/style.css``
-		- ``js/largoCore.js``
-		- ``css/widgets-php.css``
-		- ``js/widgets-php.js``
-	- in ``inc/custom-less-variables.php``, ``LARGO_DEBUG`` controls whether or not minified versions of the recompiled files are used.
-	- in ``inc/featured-media.php``, ``LARGO_DEBUG`` controls whether or not minified versions of the following files are used:
-		- ``js/featured-media.js``
-	- in ``inc/post-metaboxes.php``, ``LARGO_DEBUG`` controls whether or not minified versions of the following files are used:
-		- ``js/custom-sidebar.js``
-		- ``js/top-terms.js``
-	- in ``inc/term-icons.php``, ``LARGO_DEBUG`` controls whether or not minified versions of the following files are used:
-		- ``js/custom-term-icons.js``
-	- in ``inc/update.php``,
-		- ``js/update-page.js``
+in `inc/enqueue.php`, `LARGO_DEBUG` controls whether or not minified versions of the following files are used:
+- `css/style.css`
+- `js/largoCore.js`
+- `css/widgets-php.css`
+- `js/widgets-php.js`
 
-	Define ``LARGO_DEBUG`` to ``true`` in your ``wp-config.php`` with the following line: ::
+In `inc/custom-less-variables.php`, `LARGO_DEBUG` controls whether or not minified versions of the recompiled files are used.
 
-		define( 'LARGO_DEBUG', TRUE);
+In `inc/featured-media.php`, `LARGO_DEBUG` controls whether or not minified versions of the following files are used:
+- `js/featured-media.js`
 
-	Please be careful with ``LARGO_DEBUG``-related functionality, as it is difficult to write tests for functions including constants.
+In `inc/post-metaboxes.php`, `LARGO_DEBUG` controls whether or not minified versions of the following files are used:
+- `js/custom-sidebar.js`
+- `js/top-terms.js`
 
-.. php:const:: OPTIONS_FRAMEWORK_DIRECTORY
+In `inc/term-icons.php`, `LARGO_DEBUG` controls whether or not minified versions of the following files are used:
+- `js/custom-term-icons.js`
 
-	This constant represents the URI of the options framework, defined as ``get_template_directory_uri() . '/lib/options-framework/'`` in ``functions.php``. This path is used to enqueue the options framework CSS, color picker CSS, jquery-dependent color picker, iris.min.js, the options framework scripts, and the options framework media library uploader.
+In `inc/update.php`,
+- `js/update-page.js`
 
-.. php:const:: SHOW_GLOBAL_NAV
+Define ``LARGO_DEBUG`` to ``true`` in your ``wp-config.php`` with the following line:
 
-	The Global Nav is a thin blck bar displayed in the header of Largo, goverened by ``SHOW_GLOBAL_NAV``. ``SHOW_GLOBAL_NAV`` defaults to true, but child themes can set it to false with ``define( 'SHOW_GLOBAL_NAV', FALSE );`` in their theme ``functions.php``.
+`define( 'LARGO_DEBUG', TRUE);`
 
-.. php:const:: SHOW_STICKY_NAV
+Please be careful with `LARGO_DEBUG`-related functionality, as it is difficult to write tests for functions including constants.
 
-	**DEPRECATED** in Largo version 0.5.5. Conditional logic based on this constant should remove the conditional logic, and make sure that the HTML stucture is similar to that of `partials/nav_sticky.php <https://github.com/INN/Largo/blob/master/partials/nav-sticky.php>`_. The element ``#sticky-nav-holder`` will be shown or hidden by `navigation.js <https://github.com/INN/Largo/blob/master/js/navigation.js>`_.
+### _constant_ OPTIONS_FRAMEWORK_DIRECTORY
+
+This constant represents the URI of the options framework, defined as `get_template_directory_uri() . '/lib/options-framework/'` in `functions.php`. This path is used to enqueue the options framework CSS, color picker CSS, jquery-dependent color picker, `iris.min.js`, the options framework scripts, and the options framework media library uploader.
+
+### _constant_ SHOW_GLOBAL_NAV
+
+The Global Nav is a thin black bar displayed in the header of Largo, governed by `SHOW_GLOBAL_NAV`. `SHOW_GLOBAL_NAV` defaults to true, but child themes can set it to false with `define( 'SHOW_GLOBAL_NAV', FALSE );` in their theme `functions.php`.
+
+### _constant_ SHOW_STICKY_NAV
+
+**DEPRECATED** in Largo version 0.5.5. Conditional logic based on this constant should remove the conditional logic, and make sure that the HTML stucture is similar to that of `partials/nav_sticky.php <https://github.com/INN/Largo/blob/master/partials/nav-sticky.php>`_. The element ``#sticky-nav-holder`` will be shown or hidden by `navigation.js <https://github.com/INN/Largo/blob/master/js/navigation.js>`_.
 
 	The sticky nav used to appear on the homepage and all internal pages, and on mobile devices, governed by ``SHOW_STICKY_NAV``. ``SHOW_STICKY_NAV`` may be defined to be true or false.
 
