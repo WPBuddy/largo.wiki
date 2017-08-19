@@ -1,3 +1,5 @@
+NOTE: This page is under construction. A complete reference is available at [largo.readthedocs.io](http://largo.readthedocs.io/api/index.html).
+
 * [archive.php](archive.php)
 * feed-mailchimp.php
 * functions.php
