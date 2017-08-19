@@ -1,5 +1,3 @@
-# Contributing to Largo
-
 We welcome (and encourage) anyone who wants to contribute back to the project.
 
 To begin, [please review our contribution guidelines](https://github.com/INN/docs/blob/master/how-to-work-with-us/contributing.md).
