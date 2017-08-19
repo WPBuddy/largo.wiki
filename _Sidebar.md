@@ -26,6 +26,8 @@ For Developers
 - [[Bug Reports and Feature Requests]]
 - [[Contributing to Largo]]
 - [[Largo Constants]]
+     - The image constants
+     - The other constants
 - [[Feedback on these docs]]
         
 
