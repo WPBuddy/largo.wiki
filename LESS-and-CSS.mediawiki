@@ -1,0 +1,3 @@
+The Largo parent theme uses [[http://lesscss.org/][LESS CSS]] to generate the stylesheets including a number of elements borrowed and tweaked from [[http://getbootstrap.com/2.3.2/][Twitter Bootstrap]].
+
+You will notice that the theme's main style.css is empty except for the header block because we enqueue our styles from =css/style.css= (the output of =/less/style.less= when it's compiled), overriding the WordPress default behavior of including the =style.css= file in the root of the theme directory.
