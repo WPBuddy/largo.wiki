@@ -1,4 +1,4 @@
-If you just want to help us write documentation, you don't have to go through [the complete setup process](setup.html).
+If you just want to help us write documentation, you don't have to go through [the complete setup process](Setting-up-a-complete-Largo-dev-environment).
 
 Once you've completed this recipe, you'll be able to:
 
@@ -10,7 +10,7 @@ Once you've completed this recipe, you'll be able to:
 Setting up
 ----------
 
-This presumes that you're familiar with the command line, and are using OSX or another UNIX-like system. If you're not familiar with the command line, check out [our collection of command-line resources](intro-command-line.html).
+This presumes that you're familiar with the command line, and are using OSX or another UNIX-like system. If you're not familiar with the command line, check out [our collection of command-line resources](An-introduction-to-the-command-line).
 
 1. [Fork INN/Largo](https://github.com/INN/Largo#fork-destination-box) into your own GitHub account.
 2. Clone your branch:
@@ -27,7 +27,7 @@ This presumes that you're familiar with the command line, and are using OSX or a
 
 		cd docs
 
-	Not required, but it's recommended to [install and use virtualenv](https://jamie.curle.io/blog/installing-pip-virtualenv-and-virtualenvwrapper-on-os-x/):
+	Not required, but it's recommended to install and use `virtualenv`:
 
 		mkvirtualenv largo-docs
 		workon largo-docs
@@ -54,7 +54,7 @@ This presumes that you're familiar with the command line, and are using OSX or a
 		cd docs
 		make php && make html
 
-	But if you don't want to have to manually recreate the documentation every time you save a file, you can run ``grunt watch`` from the Largo directory. This command only rebuilds documentation, though, and doesn't recompile the API docs. (For a full list of ``grunt`` commands, see [the Largo grunt docs](grunt-commands.html).
+	But if you don't want to have to manually recreate the documentation every time you save a file, you can run ``grunt watch`` from the Largo directory. This command only rebuilds documentation, though, and doesn't recompile the API docs. (For a full list of ``grunt`` commands, see [the Largo grunt docs](Grunt-commands).
 
 7. You can view the generated docs in the `docs/_build/html` directory:
 
@@ -83,4 +83,4 @@ The (ideal) procedure for contributing documentation
 
 6. Create a pull request from your branch to INN/Largo
     - How to make a [PR on GitHub](https://help.github.com/articles/creating-a-pull-request/)
-    - If it's a big PR, please [make sure it's well-documented](/how-to-work-with-us/pull-requests.md). Thanks!
+    - If it's a big PR, please make sure it's well-documented. Thanks!
