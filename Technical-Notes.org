@@ -6,23 +6,23 @@ When you download the theme you'll notice that the /inc folder contains most of 
 
 Many of Largo's core functions are pluggable so you can write your own version of them by using the same function name in a child theme's functions.php.
 
-You can read up on how that works in the [[http://codex.wordpress.org/Child_Themes][WordPress codex section about child themes ]]
+You can read up on how that works in the [[http://codex.wordpress.org/Child_Themes][WordPress codex section about child themes ]].
 
 See: [[../api/index.html][Function Reference ]].
 
 ** Theme Options and the Options Framework
 
-Largo uses the Options Framework for the Appearance > Theme Options menu pages.
+Largo uses the [[https://wordpress.org/plugins/options-framework/][Options Framework]] for the Appearance > Theme Options menu pages.
 
-If you need to access a Theme Options value, use of_get_option() instead of the usual get_option(). The theme options pages themselves can be customized from options.php in the main theme folder.
+If you need to access a Theme Options value, use =of_get_option() instead= of the usual =get_option()=. The theme options pages themselves can be customized from =options.php= in the main theme folder.
 
-Homepage Templates
+** Homepage Templates
 
-See Homepage layouts from our Largo-Sample-Child-Theme repository.
+See [[https://github.com/INN/Largo-Sample-Child-Theme/tree/master/homepages][Homepage layouts]] from our [[https://github.com/INN/Largo-Sample-Child-Theme][Largo-Sample-Child-Theme repository]].
 
-LESS and CSS
+** LESS and CSS
 
-The Largo parent theme uses LESS CSS to generate the stylesheets including a number of elements borrowed and tweaked from Twitter Bootstrap.
+The Largo parent theme uses [[http://lesscss.org/][LESS CSS]] to generate the stylesheets including a number of elements borrowed and tweaked from [[http://getbootstrap.com/2.3.2/][Twitter Bootstrap]].
 
 You will notice that the theme's main style.css is empty except for the header block because we enqueue our styles from css/style.css (the output of /less/style.less when it's compiled), overriding the WordPress default behavior of including the style.css file in the root of the theme directory.
 
