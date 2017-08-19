@@ -1,5 +1,5 @@
 - [[Overview]]:
-	- [[Setting up a development environment]]
+- [[Setting up a development environment]]
         
 
 -----------
