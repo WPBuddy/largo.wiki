@@ -1,6 +1,6 @@
 These commands are run on the command line, prefixed with ``grunt``. For example, to rebuild the CSS after editing the LESS files, you would run ``grunt less``.
 
-Some commands require you to have external applications installed. Instructions for installing dependencies `are included in the developer documentation <index.html#setting-up-a-development-environment>`_.
+Some commands require you to have external applications installed. Instructions for installing dependencies [are included in the developer documentation](Setting-up-a-development-environment).
 
 ``less``
     Recompiles all LESS files into their corresponding CSS files, including sourcemaps, and then runs ``cssmin``.
