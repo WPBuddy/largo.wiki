@@ -1,6 +1,7 @@
 - [[For Developers]]:
-	- [[Overview]]:
-
+	- [[Overview]]
+        - [[Setting up a development environment]]
+              - [[Setting up a complete Largo dev environment]]
 
 -----------
 
