@@ -25,8 +25,8 @@ For Developers
      - [[Hooks and filters]]
 - [[Bug Reports and Feature Requests]]
 - [[Contributing to Largo]]
-[[Largo Constants]]
-[[Feedback on these docs]]
+- [[Largo Constants]]
+- [[Feedback on these docs]]
         
 
 -----------
