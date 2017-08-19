@@ -40,7 +40,7 @@ Setting up Largo and WordPress
 
 			git submodule update --init --recursive
 
-4. While you're at it, copy some configuration files from the deploy-toools folders to the project root: ::
+4. While you're at it, copy some configuration files from the deploy-toools folders to the project root:
 
 			cp -r tools/examples/
 
