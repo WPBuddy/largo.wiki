@@ -1,1 +1,0 @@
-Pluggable (overridable) Largo functions
