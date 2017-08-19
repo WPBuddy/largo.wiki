@@ -1,6 +1,3 @@
-Using Child Themes
-==================
-
 Child themes are [a feature of Wordpress](https://codex.wordpress.org/Child_Themes) that allow you to extend and override the parent theme that the child theme is based upon. We encourage you to create a child theme for your project.
 
 Creating Child Themes
