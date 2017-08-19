@@ -66,36 +66,36 @@ The Global Nav is a thin black bar displayed in the header of Largo, governed by
 
 ### _constant_ SHOW_STICKY_NAV
 
-**DEPRECATED** in Largo version 0.5.5. Conditional logic based on this constant should remove the conditional logic, and make sure that the HTML stucture is similar to that of `partials/nav_sticky.php <https://github.com/INN/Largo/blob/master/partials/nav-sticky.php>`_. The element ``#sticky-nav-holder`` will be shown or hidden by `navigation.js <https://github.com/INN/Largo/blob/master/js/navigation.js>`_.
+**DEPRECATED** in Largo version 0.5.5. Conditional logic based on this constant should remove the conditional logic, and make sure that the HTML stucture is similar to that of [partials/nav_sticky.php](https://github.com/INN/Largo/blob/master/partials/nav-sticky.php). The element `#sticky-nav-holder` will be shown or hidden by [navigation.js](https://github.com/INN/Largo/blob/master/js/navigation.js).
 
-	The sticky nav used to appear on the homepage and all internal pages, and on mobile devices, governed by ``SHOW_STICKY_NAV``. ``SHOW_STICKY_NAV`` may be defined to be true or false.
+The sticky nav used to appear on the homepage and all internal pages, and on mobile devices, governed by `SHOW_STICKY_NAV`. `SHOW_STICKY_NAV` may be defined to be true or false.
 
-.. php:const:: SHOW_MAIN_NAV
+###constant SHOW_MAIN_NAV
 
-	The main navigation appears on the homepage and all internal pages, but not on mobile devices, governed by ``SHOW_MAIN_NAV``. ``SHOW_MAIN_NAV`` defaults to true, but child themes can set it to false with ``define( 'SHOW_GLOBAL_NAV', FALSE );`` in their theme ``functions.
+The main navigation appears on the homepage and all internal pages, but not on mobile devices, governed by `SHOW_MAIN_NAV`. `SHOW_MAIN_NAV` defaults to true, but child themes can set it to false with ``define( 'SHOW_GLOBAL_NAV', FALSE );` in their theme functions.
 
-.. php:const:: SHOW_SECONDARY_NAV
+###constant SHOW_SECONDARY_NAV
 
-.. php:const:: SHOW_CATEGORY_RELATED_TOPICS
+###constant SHOW_CATEGORY_RELATED_TOPICS
 
-.. php:const:: LARGO_AVATAR_META_NAME
+###constant LARGO_AVATAR_META_NAME
 
-.. php:const:: LARGO_AVATAR_ACTION_NAME
+###constant LARGO_AVATAR_ACTION_NAME
 
-.. php:const:: LARGO_AVATAR_INPUT_NAME
+###constant LARGO_AVATAR_INPUT_NAME
 
-.. php:const:: JCLV_UNCOMPRESSED
+###constant JCLV_UNCOMPRESSED
 
-.. php:const:: DOING_AUTOSAVE
+###constant DOING_AUTOSAVE
 
-.. php:const:: PICTUREFILL_WP_PATH
+###constant PICTUREFILL_WP_PATH
 
-.. php:const:: PICTUREFILL_WP_URL
+###constant PICTUREFILL_WP_URL
 
-.. php:const:: PICTUREFILL_WP_VERSION
+###constant PICTUREFILL_WP_VERSION
 
-.. php:const:: CFTL_SELF_DIR
+###constant CFTL_SELF_DIR
 
-.. php:const:: LARGO_TEMPLATE_LANDING_VERSION
+###constant LARGO_TEMPLATE_LANDING_VERSION
 
-.. php:const:: MEDIA_CREDIT_POSTMETA_KEY
+###constant MEDIA_CREDIT_POSTMETA_KEY
