@@ -44,4 +44,4 @@ Largo does not impose any height limits on crop sizes. Thus the defaults are set
   - ``LARGE_HEIGHT`` (default: 9999): medium image crop height
   - ``MEDIUM_HEIGHT`` (default: 9999): small image crop height
 
-See also [Largo's list of constants](constants.html>`_.
+See also [Largo's list of constants](Largo-Constants).
