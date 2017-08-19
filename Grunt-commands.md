@@ -3,19 +3,23 @@ These commands are run on the command line, prefixed with ``grunt``. For example
 Some commands require you to have external applications installed. Instructions for installing dependencies [are included in the developer documentation](Setting-up-a-development-environment).
 
 ``less``
-    Recompiles all LESS files into their corresponding CSS files, including sourcemaps, and then runs ``cssmin``.
-    The list of files that will be compiled is defined in ``Gruntfile.js`` in the variable ``cssLessFiles``.
+
+Recompiles all LESS files into their corresponding CSS files, including sourcemaps, and then runs ``cssmin``.
+The list of files that will be compiled is defined in ``Gruntfile.js`` in the variable ``cssLessFiles``.
 
 ``uglify``
-    Minifies Largo's ``.js`` JavaScript files to ``.min.js`` files.
+
+Minifies Largo's ``.js`` JavaScript files to ``.min.js`` files.
 
 ``cssmin``
-    Takes all ``.css`` files in ``css/`` and ``homepages/assets/css`` that are not ``.min.css`` files and makes minified versions with the file extension ``.min.css``.
+
+Takes all ``.css`` files in ``css/`` and ``homepages/assets/css`` that are not ``.min.css`` files and makes minified versions with the file extension ``.min.css``.
 
 ``shell``
-    Runs commands directly on the command line, instead of running Grunt modules.
 
-    These commands require you to have set up Largo according to the `complete dev environment <setup.html>`_ or `documentation contribution environment <setup-documentation.html>`_ instructions, because they require several Python libraries that were installed by following those instructions. Besure to have activated your python virtualenv with ``workon``, as described in those instructions.
+Runs commands directly on the command line, instead of running Grunt modules.
+
+These commands require you to have set up Largo according to the [complete dev environment](Setting-up-a-development-environment) or [documentation contribution environment](Setting-up-Largo-to-contribute-documentation) instructions, because they require several Python libraries that were installed by following those instructions. Besure to have activated your python virtualenv with ``workon``, as described in those instructions.
 
     ``shell:apidocs``
         Recompiles the `Largo API Docs </api/>`_ from structured comments in Largo's PHP code using `/docs/generate_api_docs.py <https://github.com/INN/Largo/blob/master/docs/generate_api_docs.py>`_ into reStructuredText files.
