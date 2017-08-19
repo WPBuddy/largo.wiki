@@ -1,17 +1,16 @@
 ** About the ``inc/`` directory
----------------------------
 
 When you download the theme you'll notice that the /inc folder contains most of the add-on functionality for the parent theme and all of these files are then loaded up via functions.php
 
-Pluggable (overridable) Largo functions
+**Pluggable (overridable) Largo functions
 
 Many of Largo's core functions are pluggable so you can write your own version of them by using the same function name in a child theme's functions.php.
 
-You can read up on how that works in the WordPress codex section about child themes.
+You can read up on how that works in the [[http://codex.wordpress.org/Child_Themes][WordPress codex section about child themes ]]
 
-See: Function Reference.
+See: `Function Reference <../api/index.html>`_.
 
-Theme Options and the Options Framework
+** Theme Options and the Options Framework
 
 Largo uses the Options Framework for the Appearance > Theme Options menu pages.
 
