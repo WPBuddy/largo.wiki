@@ -1,6 +1,7 @@
-[[Sites-Using-Largo]]
+
 For Developers
 - [[Overview]]:
+- [[Sites-Using-Largo]]
 - [[Setting up a development environment]]
      - [[Setting up a complete Largo dev environment]]
      - [[Setting up Largo to contribute documentation]]
