@@ -57,8 +57,9 @@ We've created a `Largo-Sample-Child-Theme repository <https://github.com/INN/Lar
 
 Visit the repository page to learn more about the following as they pertain to Largo-based child themes:
 
-- `Unit Tests and Continuous Integration <https://github.com/INN/Largo-Sample-Child-Theme/blob/master/tests/readme.md>`_
-- `Stylesheets (LESS and CSS) <https://github.com/INN/Largo-Sample-Child-Theme/blob/master/less/readme.md>`_
-- `Theme Directory Layout <https://github.com/INN/Largo-Sample-Child-Theme#theme-directory-structure>`_
-- `Custom Theme Javascript or CSS <https://github.com/INN/Largo-Sample-Child-Theme#removing-or-replacing-largo-javascript-or-css>`_
-- `Removing or replacing Largo Javascript or CSS <https://github.com/INN/Largo-Sample-Child-Theme#removing-or-replacing-largo-javascript-or-css>`_
+- [Unit Tests and Continuous Integration](https://github.com/INN/Largo-Sample-Child-Theme/blob/master/tests/readme.md)
+- [Stylesheets (LESS and CSS)](https://github.com/INN/Largo-Sample-Child-Theme/blob/master/less/readme.md)
+- [Theme Directory Layout](https://github.com/INN/Largo-Sample-Child-Theme#theme-directory-structure)
+- [Custom Theme Javascript or CSS](https://github.com/INN/Largo-Sample-Child-Theme#removing-or-replacing-largo-javascript-or-css)
+- [Removing or replacing Largo Javascript or CSS](https://github.com/INN/Largo-Sample-Child-Theme#removing-or-replacing-largo-javascript-or-css)
+
