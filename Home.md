@@ -60,9 +60,4 @@ Mailing List: http://eepurl.com/yu0bT
 * [INN website](https://inn.org/)
 
 
-[User Forum](http://support.largoproject.org/support/discussions)
-
-[Twitter](http://twitter.com/largoproject)
-
-[Mailing List](http://eepurl.com/yu0bT)
 
