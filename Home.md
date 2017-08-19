@@ -30,6 +30,7 @@ Mailing List: http://eepurl.com/yu0bT
 * [Child Themes](https://github.com/INN/largo/wiki/Child-Themes)
   * [What is a child theme?](https://github.com/INN/largo/wiki/What-is-a-child-theme%3F)
   * [Why should you use a child theme?](https://github.com/INN/largo/wiki/Why-should-you-use-a-child-theme%3F)
+  * [Using child themes](https://github.com/INN/largo/wiki/Using-Child-Themes)
 * [Custom Post Templates](https://github.com/INN/largo/wiki/Custom-Post-Templates)
 * [Technical Notes](https://github.com/INN/largo/wiki/Technical-Notes)
   * [Misc notes](https://github.com/INN/largo/wiki/Misc-Notes)
