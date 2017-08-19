@@ -2,7 +2,7 @@
 
 **filter: largo_homepage_feature_stories_list_maximum**
 
-    Filter the number of posts to display in the list of feature stories in 'HomepageSingleWithFeatured' templates.
+Filter the number of posts to display in the list of feature stories in 'HomepageSingleWithFeatured' templates.
 
     *args: $max*
 
