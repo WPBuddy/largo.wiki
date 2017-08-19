@@ -1,6 +1,3 @@
-An introduction to the command line
-===================================
-
 Coursework introductions to the command line:
 
 - CodeCademy: https://www.codecademy.com/learn/learn-the-command-line
