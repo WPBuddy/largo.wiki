@@ -70,32 +70,32 @@ The Global Nav is a thin black bar displayed in the header of Largo, governed by
 
 The sticky nav used to appear on the homepage and all internal pages, and on mobile devices, governed by `SHOW_STICKY_NAV`. `SHOW_STICKY_NAV` may be defined to be true or false.
 
-###constant SHOW_MAIN_NAV
+### _constant_ SHOW_MAIN_NAV
 
 The main navigation appears on the homepage and all internal pages, but not on mobile devices, governed by `SHOW_MAIN_NAV`. `SHOW_MAIN_NAV` defaults to true, but child themes can set it to false with ``define( 'SHOW_GLOBAL_NAV', FALSE );` in their theme functions.
 
-###constant SHOW_SECONDARY_NAV
+### _constant_ SHOW_SECONDARY_NAV
 
-###constant SHOW_CATEGORY_RELATED_TOPICS
+### _constant_ SHOW_CATEGORY_RELATED_TOPICS
 
-###constant LARGO_AVATAR_META_NAME
+### _constant_ LARGO_AVATAR_META_NAME
 
-###constant LARGO_AVATAR_ACTION_NAME
+### _constant_ LARGO_AVATAR_ACTION_NAME
 
-###constant LARGO_AVATAR_INPUT_NAME
+### _constant_ LARGO_AVATAR_INPUT_NAME
 
-###constant JCLV_UNCOMPRESSED
+### _constant_ JCLV_UNCOMPRESSED
 
-###constant DOING_AUTOSAVE
+### _constant_ DOING_AUTOSAVE
 
-###constant PICTUREFILL_WP_PATH
+### _constant_ PICTUREFILL_WP_PATH
 
-###constant PICTUREFILL_WP_URL
+### _constant_ PICTUREFILL_WP_URL
 
-###constant PICTUREFILL_WP_VERSION
+### _constant_ PICTUREFILL_WP_VERSION
 
-###constant CFTL_SELF_DIR
+### _constant_ CFTL_SELF_DIR
 
-###constant LARGO_TEMPLATE_LANDING_VERSION
+### _constant_ LARGO_TEMPLATE_LANDING_VERSION
 
-###constant MEDIA_CREDIT_POSTMETA_KEY
+### _constant_ MEDIA_CREDIT_POSTMETA_KEY
