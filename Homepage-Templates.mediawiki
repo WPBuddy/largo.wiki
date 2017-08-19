@@ -1,0 +1,1 @@
+See [[https://github.com/INN/Largo-Sample-Child-Theme/tree/master/homepages][Homepage layouts]] from our [[https://github.com/INN/Largo-Sample-Child-Theme][Largo-Sample-Child-Theme repository]].
