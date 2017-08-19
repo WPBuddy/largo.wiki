@@ -10,6 +10,7 @@
 - [[Custom Post Templates]]
 - [[Technical Notes]]
      - [[Misc notes]]
+     - [[Image Sizes]]
      - [[Grunt commands]]
      - [[Hooks and filters]]
 - [[Function Reference]]
