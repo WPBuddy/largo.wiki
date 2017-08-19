@@ -53,7 +53,7 @@ This option is only intended for making some basic changes to your site's styles
 Advanced Theme Development and Modification
 -------------------------------------------
 
-We've created a `Largo-Sample-Child-Theme repository <https://github.com/INN/Largo-Sample-Child-Theme>`_ to illustrate how we organize child themes that extend Largo.
+We've created a [Largo-Sample-Child-Theme repository] (https://github.com/INN/Largo-Sample-Child-Theme) to illustrate how we organize child themes that extend Largo.
 
 Visit the repository page to learn more about the following as they pertain to Largo-based child themes:
 
