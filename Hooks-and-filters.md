@@ -1,6 +1,6 @@
 **Homepage template filters**
 
-**filter: largo_homepage_feature_stories_list_maximum**
+filter: **largo_homepage_feature_stories_list_maximum**
 
 Filter the number of posts to display in the list of feature stories in 'HomepageSingleWithFeatured' templates.
 
@@ -12,32 +12,32 @@ filter: **largo_homepage_series_stories_list_minimum**
 
 Filter the minimum number of posts to show in a series list in the HomepageSingleWithSeriesStories homepage list.
 
-    This is used in the query for the series list of posts in the same series as the main feature. If fewer than this number of posts exist, the list is hidden and the headline dominates the full box.
+This is used in the query for the series list of posts in the same series as the main feature. If fewer than this number of posts exist, the list is hidden and the headline dominates the full box.
 
 filter: **largo_homepage_series_stories_list_maximum**
 
-    *args: $max*
+*args: $max*
 
-    Filter the maximum number of posts to show in a series list in the HomepageSingleWithSeriesStories homepage list.
+Filter the maximum number of posts to show in a series list in the HomepageSingleWithSeriesStories homepage list.
 
-    This is used in the query for the series list of posts in the same series as the main feature. This is the maximum number of posts that will display in the list.
+This is used in the query for the series list of posts in the same series as the main feature. This is the maximum number of posts that will display in the list.
 
 filter: **largo_homepage_topstories_post_count**
 
-    *args: $posts_per_page*
+*args: $posts_per_page*
 
-    Filter the number of posts that are displayed in the right-hand side of the Top Stories homepage template.
+Filter the number of posts that are displayed in the right-hand side of the Top Stories homepage template.
 
-    This is used in the query for the list of posts in the "Homepage Featured" taxonomy. If more than 3 posts are found, they will display under a "More Headlines" heading, just as headline links.
+This is used in the query for the list of posts in the "Homepage Featured" taxonomy. If more than 3 posts are found, they will display under a "More Headlines" heading, just as headline links.
 
 **Other filters and actions**
 
 filter: **largo_additional_networks**
 
-    Called in `inc/widgets/largo-follow.php` and 'inc/header-footer.php' to allow child themes to add additional social networks for social buttons, etc.`_.
+Called in `inc/widgets/largo-follow.php` and 'inc/header-footer.php' to allow child themes to add additional social networks for social buttons, etc.`_.
 post type.
 
-    **Usage:** ::
+**Usage:** ::
 
     function gijn_additional_networks( $networks ) {
 		if ( of_get_option( 'listserv_link' ) ) {
