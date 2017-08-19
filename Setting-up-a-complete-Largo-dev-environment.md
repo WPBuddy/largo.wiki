@@ -153,11 +153,11 @@ Setting up Largo and WordPress
 
 14. Now you're going to set up WordPress on Vagrant. Open a browser and point it at http://vagrant.dev/. You should automatically be redirected to http://vagrant.dev/wp-admin/setup-config.php. Choose your language, then enter the details below as they are entered in your ``Fabfile.py``:
 
-    * Database Name: `largoproject`
-    * User Name: `root`
-    * Password: `root`
-    * Database Host: `localhost`
-    * Table Prefix: `wp_`
+		Database Name: `largoproject`
+		User Name: `root`
+		Password: `root`
+		Database Host: `localhost`
+		Table Prefix: `wp_`
 
 15. If you are working on a multisite install, you will want to add these settings to ``wp-config.php`` at the bottom, before "Do not edit below this line."
 
@@ -174,12 +174,12 @@ Setting up Largo and WordPress
 
 You have installed:
 
-	- INN's deploy tools
-	- the Largo theme
-	- Grunt and the nodejs packages we use to handle a bunch of things
-	- pip, virtualenv, a largo-docs virtualenv, sphinx, and everything needed to rebuild the documentation
-	- doxphp and dpxphp2sphinx
-	- WordPress on a Vagrant virtual machine
+* INN's deploy tools
+* the Largo theme
+* Grunt and the nodejs packages we use to handle a bunch of things
+* pip, virtualenv, a largo-docs virtualenv, sphinx, and everything needed to rebuild the documentation
+* doxphp and dpxphp2sphinx
+* WordPress on a Vagrant virtual machine
 
 Some notes about Vagrant
 ------------------------
@@ -206,7 +206,7 @@ Most fabric commands take the form of
 
 Every command in [the list of commands](https://github.com/INN/deploy-tools/blob/master/COMMANDS.md) is prefixed with ``fab``.
 
-If you recieve an error when running your command, make sure that you have run ``workon largo-umbrella``, or the name of the Python virtualenv you are using. When run, ``workon`` will prefix your prompt:
+If you receive an error when running your command, make sure that you have run ``workon largo-umbrella``, or the name of the Python virtualenv you are using. When run, ``workon`` will prefix your prompt:
 
 	you@computer:~$ workon largo
 	(largo-umbrella)you@computer:~$
