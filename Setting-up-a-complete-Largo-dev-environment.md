@@ -79,13 +79,13 @@ Setting up Largo and WordPress
 
 9. Our API docs/function reference uses doxphp to generate documentation based on the comments embedded in Largo's source code. You'll need to install doxphp to generate API docs.
 
-	* Installation process with PEAR: ::
+	* Installation process with PEAR:
 
 			pear channel-discover pear.avalanche123.com
 			pear install avalanche123/doxphp-beta
 
 
-	* Installation process with git. This requires you to know where your ``bin`` directory is ::
+	* Installation process with git. This requires you to know where your ``bin`` directory is
 
 			git clone https://github.com/avalanche123/doxphp.git
 			cd doxphp/bin
