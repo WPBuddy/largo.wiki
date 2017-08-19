@@ -1,12 +1,12 @@
 Using Child Themes
 ==================
 
-Child themes are [a feature of Wordpress](https://codex.wordpress.org/Child_Themes)> that allow you to extend and override the parent theme that the child theme is based upon. We encourage you to create a child theme for your project.
+Child themes are [a feature of Wordpress](https://codex.wordpress.org/Child_Themes) that allow you to extend and override the parent theme that the child theme is based upon. We encourage you to create a child theme for your project.
 
 Creating Child Themes
 ---------------------
 
-In order to make it easier to upgrade to future versions of the Largo parent theme, you will want to add any customizations that are unique to your site by creating a child theme. WordPress has a `tutorial you can follow <http://codex.wordpress.org/Child_Themes>`_ that explains how to create and configure a child theme.
+In order to make it easier to upgrade to future versions of the Largo parent theme, you will want to add any customizations that are unique to your site by creating a child theme. WordPress has a [tutorial you can follow](http://codex.wordpress.org/Child_Themes) that explains how to create and configure a child theme.
 
 NEVER modify the Largo parent theme directly, even to make small changes. It will make your life much harder when we release a new version because your changes are highly likely to be overwritten.
 
