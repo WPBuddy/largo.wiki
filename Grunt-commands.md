@@ -21,14 +21,19 @@ Runs commands directly on the command line, instead of running Grunt modules.
 
 These commands require you to have set up Largo according to the [complete dev environment](Setting-up-a-development-environment) or [documentation contribution environment](Setting-up-Largo-to-contribute-documentation) instructions, because they require several Python libraries that were installed by following those instructions. Besure to have activated your python virtualenv with ``workon``, as described in those instructions.
 
-    ``shell:apidocs``
-        Recompiles the `Largo API Docs </api/>`_ from structured comments in Largo's PHP code using `/docs/generate_api_docs.py <https://github.com/INN/Largo/blob/master/docs/generate_api_docs.py>`_ into reStructuredText files.
+``shell:apidocs``
 
-    ``shell:sphinx``
-        Converts all available reStructuredText files into HTML documentation, which is saved locally in ``docs/_build/html/``. If you want to preview these docs without pushing them to `largo.readthedocs.io <https://largo.readthedocs.io>`_, run ``python -m SimpleHTTPServer`` as described in `the documentation contribution instructions <setup-documentation.html#setting-up>`_.
+Recompiles the [Largo API Docs] </api/> from structured comments in Largo's PHP code using [/docs/generate_api_docs.py](https://github.com/INN/Largo/blob/master/docs/generate_api_docs.py) into reStructuredText files.
 
-    ``shell:msmerge``
-        Runs `msgmerge <https://www.gnu.org/software/gettext/manual/html_node/msgmerge-Invocation.html>`_ to merge translation files.
+``shell:sphinx``
+
+Converts all available reStructuredText files into HTML documentation, which is saved locally in ``docs/_build/html/``. If you want to preview these docs without pushing them to `largo.readthedocs.io <https://largo.readthedocs.io>`_, run 
+
+``python -m SimpleHTTPServer`` as described in [the documentation contribution instructions]setup-documentation.html#setting-up>`_.
+
+``shell:msmerge``
+
+Runs `msgmerge <https://www.gnu.org/software/gettext/manual/html_node/msgmerge-Invocation.html>`_ to merge translation files.
 
 ``watch``
     Runs ``less`` if a ``.less`` file in ``less/`` or ``homepages/assets/less/`` is modified.
