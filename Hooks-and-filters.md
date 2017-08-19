@@ -39,7 +39,7 @@ post type.
 
 **Usage:** ::
 
-    function gijn_additional_networks( $networks ) {
+function gijn_additional_networks( $networks ) {
 		if ( of_get_option( 'listserv_link' ) ) {
 			$gijn_networks = array( 
 				'listserv' => 'Join The GIJN Listserv'
