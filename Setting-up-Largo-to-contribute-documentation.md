@@ -1,7 +1,7 @@
 Setting up Largo to contribute documentation
 ============================================
 
-If you just want to help us write documentation, you don't have to go through `the complete setup process. <setup.html>`_
+If you just want to help us write documentation, you don't have to go through [the complete setup process](setup.html).
 
 Once you've completed this recipe, you'll be able to:
 
@@ -13,33 +13,29 @@ Once you've completed this recipe, you'll be able to:
 Setting up
 ----------
 
-This presumes that you're familiar with the command line, and are using OSX or another UNIX-like system. If you're not familiar with the command line, check out `our collection of command-line resources <intro-command-line.html>`_.
+This presumes that you're familiar with the command line, and are using OSX or another UNIX-like system. If you're not familiar with the command line, check out [our collection of command-line resources](intro-command-line.html).
 
-1. `Fork INN/Largo <https://github.com/INN/Largo#fork-destination-box>`_ into your own GitHub account.
+1. [Fork INN/Largo](https://github.com/INN/Largo#fork-destination-box) into your own GitHub account.
 2. Clone your branch:
-
-	::
 
 		git clone git@github.com:you/Largo.git
 
 3. Check out the `write-the-docs` branch:
 
-	::
-
 		git checkout write-the-docs
 
 4. Install the required dependencies
 
-	We use some Python libraries to generate our documentation. To install the requirements: ::
+	We use some Python libraries to generate our documentation. To install the requirements:
 
 		cd docs
 
-	Not required, but it's recommended to `install and use virtualenv <https://jamie.curle.io/blog/installing-pip-virtualenv-and-virtualenvwrapper-on-os-x/>`_: ::
+	Not required, but it's recommended to [install and use virtualenv](https://jamie.curle.io/blog/installing-pip-virtualenv-and-virtualenvwrapper-on-os-x/):
 
 		mkvirtualenv largo-docs
 		workon largo-docs
 
-	Then: ::
+	Then: 
 
 		pip install -r requirements.txt
 
