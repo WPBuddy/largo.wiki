@@ -1,1 +1,3 @@
-Intro text xxxx
+- [What is a child theme?](https://github.com/INN/largo/wiki/What-is-a-child-theme%3F)
+- [Grunt commands](https://github.com/INN/largo/wiki/Why-should-you-use-a-child-theme%3F)
+- [Hooks and filters](https://github.com/INN/largo/wiki/Using-Child-Themes)
