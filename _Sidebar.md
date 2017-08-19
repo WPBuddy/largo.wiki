@@ -1,4 +1,4 @@
-- [[Using your site]]:
+- [[For Developers]]:
 	- [[Adding content]]
 	- [[Formatting content]]
 	- [[Optimizing content]]
