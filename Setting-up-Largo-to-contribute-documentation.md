@@ -1,6 +1,3 @@
-Setting up Largo to contribute documentation
-============================================
-
 If you just want to help us write documentation, you don't have to go through [the complete setup process](setup.html).
 
 Once you've completed this recipe, you'll be able to:
@@ -75,11 +72,15 @@ The (ideal) procedure for contributing documentation
 1. [Choose an issue](https://github.com/INN/Largo/milestones/Write%20The%20Docs)
 2. Comment on the issue that you're taking it.
 3. Create a new branch with your contributions, named after the issue:
-	git checkout -b 613-partials-sticky-posts
+
+			git checkout -b 613-partials-sticky-posts
+
 4. Make your changes
 5. Commit and push:
-	git commit
-	git push -u origin 613-partials-sticky-posts
+
+			git commit
+			git push -u origin 613-partials-sticky-posts
+
 6. Create a pull request from your branch to INN/Largo
     - How to make a [PR on GitHub](https://help.github.com/articles/creating-a-pull-request/)
     - If it's a big PR, please [make sure it's well-documented](/how-to-work-with-us/pull-requests.md). Thanks!
