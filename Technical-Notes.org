@@ -24,14 +24,15 @@ See [[https://github.com/INN/Largo-Sample-Child-Theme/tree/master/homepages][Hom
 
 The Largo parent theme uses [[http://lesscss.org/][LESS CSS]] to generate the stylesheets including a number of elements borrowed and tweaked from [[http://getbootstrap.com/2.3.2/][Twitter Bootstrap]].
 
-You will notice that the theme's main style.css is empty except for the header block because we enqueue our styles from css/style.css (the output of /less/style.less when it's compiled), overriding the WordPress default behavior of including the style.css file in the root of the theme directory.
+You will notice that the theme's main style.css is empty except for the header block because we enqueue our styles from =css/style.css= (the output of =/less/style.less= when it's compiled), overriding the WordPress default behavior of including the =style.css= file in the root of the theme directory.
 
-TGM Plugin Activation
+** TGM Plugin Activation
 
-We use TGM Plugin Activation to package a couple of plugins with the Largo theme that are not currently available in the WordPress plugin directory and to recommend plugins for a number of tasks that are commonly requested for news websites.
+We use [[https://github.com/thomasgriffin/TGM-Plugin-Activation][TGM Plugin Activation]] to package a couple of plugins with the Largo theme that are not currently available in the WordPress plugin directory and to recommend plugins for a number of tasks that are commonly requested for news websites.
 
 The rest of the theme files and the folder structure should be familiar to most WordPress developers, but if you have any questions, feel free to send us an email at largo@inn.org
-Compiling translation files
+
+** Compiling translation files
 
 To rebuild the translation files, run the following commands:
 
@@ -39,13 +40,14 @@ grunt pot
 msgmerge -o lang/es_ES.po.merged lang/es_ES.po lang/largo.pot
 mv lang/es_ES.po.merged lang/es_ES.po
 grunt po2mo
-Images
 
-See the Largo User Guide for Administrators Theme Images page to see the list of image types and sizes you'll need to get your site up and running.
+** Images
+
+See the [[https://largo.inn.org/guides/administrators/theme-options/theme-images/][Largo User Guide for Administrators Theme Images page]] to see the list of image types and sizes you'll need to get your site up and running.
 
 More on image sizes:
 
-Largo Image Sizes and Constants
+[[imagesizes.html][Largo Image Sizes and Constants]]
 .. toctree::
     :maxdepth: 2
 
