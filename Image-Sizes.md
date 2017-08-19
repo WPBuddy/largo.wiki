@@ -1,5 +1,5 @@
 
-Largo defines several image sizes for use in various parts of the theme. All sizes are based on a set of constants defined in `functions.php <../api/functions.html>`_. Child themes can override these presets to change the size of images throughout the theme.
+Largo defines several image sizes for use in various parts of the theme. All sizes are based on a set of constants defined in [functions.php](https://github.com/INN/largo/blob/master/functions.php). Child themes can override these presets to change the size of images throughout the theme.
 
 Image Sizes
 -----------
@@ -44,4 +44,4 @@ Largo does not impose any height limits on crop sizes. Thus the defaults are set
   - ``LARGE_HEIGHT`` (default: 9999): medium image crop height
   - ``MEDIUM_HEIGHT`` (default: 9999): small image crop height
 
-See also `Largo's list of constants <constants.html>`_.
+See also [Largo's list of constants](constants.html>`_.
