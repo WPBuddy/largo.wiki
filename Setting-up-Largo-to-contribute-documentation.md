@@ -1,0 +1,1 @@
+Setting up Largo to contribute documentation
