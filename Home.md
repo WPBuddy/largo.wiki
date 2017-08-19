@@ -25,10 +25,11 @@ Mailing List: http://eepurl.com/yu0bT
 
 ## For Developers
 * [For Developers](https://github.com/INN/largo/wiki/For-Developers)
-   * [Overview](https://github.com/INN/largo/wiki/Overview)
-
-
-
+* [Overview](https://github.com/INN/largo/wiki/Overview)
+* [Setting up a development environment](https://github.com/INN/largo/wiki/Setting-up-a-development-environment)
+  * [Setting up a complete Largo dev environment](https://github.com/INN/largo/wiki/Setting-up-a-complete-Largo-dev-environment)
+  * [Setting up Largo to contribute documentation](https://github.com/INN/largo/wiki/Setting-up-Largo-to-contribute-documentation)
+  * [An introduction to the command line](https://github.com/INN/largo/wiki/An-introduction-to-the-command-line)
 
 User Forum: http://support.largoproject.org/support/discussions
 
