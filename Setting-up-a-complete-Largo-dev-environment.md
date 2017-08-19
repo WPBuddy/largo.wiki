@@ -1,14 +1,10 @@
-Setting up a complete Largo dev environment
-===========================================
-
 This recipe will walk you through setting up a fresh WordPress install on a Vagrant Virtualbox machine with INN's deploy tools and Largo installed.
 
 We'll walk you through the overall setup of the WordPress directory, and then we'll walk you through setting up Largo and its development requirements.
 
-Software to install first
--------------------------
+## Software to install first
 
-From `INN's computer setup guide <https://github.com/INN/docs/blob/master/staffing/onboarding/os-x-setup.md#command-line-utilities>`_, install the following software:
+From [INN's computer setup guide](https://github.com/INN/docs/blob/master/staffing/onboarding/os-x-setup.md#command-line-utilities), install the following software:
 
 - git
 - wget
@@ -28,39 +24,38 @@ Once you have all that set up, you're ready to install Largo and WordPress insid
 Setting up Largo and WordPress
 ------------------------------
 
-1. First, create a new directory. This will be version-controlled with git, to make it easier to update Largo and the deploy tools. If you're hosting WordPress someplace that allows SFTP access, our deploy tools will help you version-control your deploy, for fun and profit. ::
+1. First, create a new directory. This will be version-controlled with git, to make it easier to update Largo and the deploy tools. If you're hosting WordPress someplace that allows SFTP access, our deploy tools will help you version-control your deploy, for fun and profit.
 
-	mkdir umbrella
-	cd umbrella
-	git init
+			mkdir umbrella
+			cd umbrella
+			git init
 
-2. Add the deploy-tools and Largo repositories. ::
+2. Add the deploy-tools and Largo repositories.
 
 			git submodule add https://github.com/INN/deploy-tools.git tools
 			git submodule add https://github.com/INN/Largo.git wp-content/themes/largo-dev
 
 
-3. Update all the submodules ::
+3. Update all the submodules
 
-	git submodule update --init --recursive
+			git submodule update --init --recursive
 
 4. While you're at it, copy some configuration files from the deploy-toools folders to the project root: ::
 
-			cp -r tools/examples/ .
+			cp -r tools/examples/
 
+5. Now, on to Largo.
 
-5. Now, on to Largo. ::
-
-	cd wp-content/themes/largo-dev
+			cd wp-content/themes/largo-dev
 
 6. You're going to have to install some things first.
 
 
 7. First, install the Python dependencies.
 
-	We use a few Python libraries for this project, including `Fabric <http://www.fabfile.org>`_ which powers the INN deploy-tools to elegantly run `many common but complex tasks <https://github.com/INN/deploy-tools/blob/master/COMMANDS.md>`_. In the `OS X setup guide <https://github.com/INN/docs/blob/master/staffing/onboarding/os-x-setup.md>`_, you should have installed Python virtualenv and virtualenvwrapper.
+	We use a few Python libraries for this project, including [Fabric](http://www.fabfile.org) which powers the INN deploy-tools to elegantly run [many common but complex tasks](https://github.com/INN/deploy-tools/blob/master/COMMANDS.md). In the [OS X setup guide](https://github.com/INN/docs/blob/master/staffing/onboarding/os-x-setup.md), you should have installed Python virtualenv and virtualenvwrapper.
 
-	Make sure you tell virtualenvwrapper where the umbrella is. ::
+	Make sure you tell virtualenvwrapper where the umbrella is.
 
 		export WORKON_HOME=~/largo-umbrella
 		mkdir -p $WORKON_HOME
@@ -69,7 +64,7 @@ Setting up Largo and WordPress
 
 	You should add that last line to your .bashrc or your .bash_profile.
 
-	Now we can create a virtual environment and install the required Python libraries: ::
+	Now we can create a virtual environment and install the required Python libraries:
 
 		mkvirtualenv largo-umbrella --no-site-packages
 		workon largo-umbrella
@@ -77,31 +72,31 @@ Setting up Largo and WordPress
 
 8. Now, the NodeJS dependencies.
 
-	If this command fails, make sure you're in the ``largo-dev`` directory. ::
+	If this command fails, make sure you're in the `largo-dev` directory.
 
 		npm install
 
 
 9. Our API docs/function reference uses doxphp to generate documentation based on the comments embedded in Largo's source code. You'll need to install doxphp to generate API docs.
 
-	- Installation process with PEAR: ::
+	* Installation process with PEAR: ::
 
-		pear channel-discover pear.avalanche123.com
-		pear install avalanche123/doxphp-beta
+			pear channel-discover pear.avalanche123.com
+			pear install avalanche123/doxphp-beta
 
 
-	- Installation process with git. This requires you to know where your ``bin`` directory is ::
+	* Installation process with git. This requires you to know where your ``bin`` directory is ::
 
-		git clone https://github.com/avalanche123/doxphp.git
-		cd doxphp/bin
-		mv doxph* /path/to/bin/
+			git clone https://github.com/avalanche123/doxphp.git
+			cd doxphp/bin
+			mv doxph* /path/to/bin/
 
 
 	The last step may require you to use sudo.
 
 10. Make sure that you have the necessary prerequisites for these next steps.
 
-	From the top level of the project, run the setup routine `as described in the deploy-tools documentation <https://github.com/INN/deploy-tools#setup>`_ ::
+	From the top level of the project, run the setup routine [as described in the deploy-tools documentation](https://github.com/INN/deploy-tools#setup)
 
 		fab wp.verify_prerequisites
 
@@ -115,19 +110,19 @@ Setting up Largo and WordPress
 	INN's deploy tools have a handy utility that will install any tagged release of WordPress for you.
 
 	1. ``cd`` to the top level of your project, on the same level as the tools/ directory where INN/deploy-tools was installed.
-	2. Find the version number of `the latest release of WordPress <https://github.com/WordPress/WordPress/tags>`_ and use its number in the folloiwing command ::
+	2. Find the version number of [the latest release of WordPress](https://github.com/WordPress/WordPress/tags) and use its number in the following command
 
 		fab wp.install:4.2.2
 
 
-	3. In the computer setup section above, you installed Vagrant. Now, create the virtual machine: ::
+	3. In the computer setup section above, you installed Vagrant. Now, create the virtual machine:
 
 		vagrant up
 
 
-	5. While you're waiting, why not stand up, stretch, and make a cup of tea? Downloading the virtual machine disk image and provisioning it will take a while.In that time, it downloads the image of a Ubuntu Linux system, installs the MySQL and PHP servers, along with all of the most recent updates, and configures it just so that all the Fabric commands work.
+	4. While you're waiting, why not stand up, stretch, and make a cup of tea? Downloading the virtual machine disk image and provisioning it will take a while.In that time, it downloads the image of a Ubuntu Linux system, installs the MySQL and PHP servers, along with all of the most recent updates, and configures it just so that all the Fabric commands work.
 
-	6. When it's done, edit your `/etc/hosts` file: ::
+	5. When it's done, edit your `/etc/hosts` file:
 
 			sudo nano /etc/hosts
 
@@ -143,20 +138,20 @@ Setting up Largo and WordPress
 
 12. Now that the vagrant box is up and running, you can create a database for it to use:
 
-	Without any arguments, this command will read the defaults from the ``Fabfile.py`` in the root of your project directory. ::
+	Without any arguments, this command will read the defaults from the ``Fabfile.py`` in the root of your project directory.
 
 		fab vagrant.create_db
 
 
 13. Now, let's take a snapshot of the virtual machine in its new, provisioned, freshly-deployed state.
 
-	You can name the snapshot anything you want, and I would recommend describing it in a short way that describes what that state would give you if you were to revert. ::
+	You can name the snapshot anything you want, and I would recommend describing it in a short way that describes what that state would give you if you were to revert.
 
 		vagrant plugin install vagrant-vbox-snapshot
 		vagrant snapshot take default snapshot_name_goes_here
 
 
-14. Now you're going to set up WordPress on Vagrant. Open a browser and point it at http://vagrant.dev/. You should automatically be redirected to http://vagrant.dev/wp-admin/setup-config.php. Choose your language, then enter the details below as they are entered in your ``Fabfile.py``: ::
+14. Now you're going to set up WordPress on Vagrant. Open a browser and point it at http://vagrant.dev/. You should automatically be redirected to http://vagrant.dev/wp-admin/setup-config.php. Choose your language, then enter the details below as they are entered in your ``Fabfile.py``:
 
     * Database Name: `largoproject`
     * User Name: `root`
@@ -165,8 +160,6 @@ Setting up Largo and WordPress
     * Table Prefix: `wp_`
 
 15. If you are working on a multisite install, you will want to add these settings to ``wp-config.php`` at the bottom, before "Do not edit below this line."
-
-	::
 
 
 		/* Make this a multisite install. */
@@ -204,16 +197,16 @@ If you're unable to log in, try powering the Vagrant machine off through the Vir
 Some notes about deploy-tools and Fabric
 ----------------------------------------
 
-The full list of supported commands can be found in `the deploy-tools documentation <https://github.com/INN/deploy-tools/blob/master/COMMANDS.md>`_.
+The full list of supported commands can be found in [the deploy-tools documentation](https://github.com/INN/deploy-tools/blob/master/COMMANDS.md).
 
-Most fabric commands take the form of ::
+Most fabric commands take the form of 
 
 	fab <environment> <branch> <action>
 	fab <action that defines its own environment>:arguments
 
-Every command in `the list of commands <https://github.com/INN/deploy-tools/blob/master/COMMANDS.md>`_ is prefixed with ``fab``.
+Every command in [the list of commands](https://github.com/INN/deploy-tools/blob/master/COMMANDS.md) is prefixed with ``fab``.
 
-If you recieve an error when running your command, make sure that you have run ``workon largo-umbrella``, or the name of the Python virtualenv you are using. When run, ``workon`` will prefix your prompt: ::
+If you recieve an error when running your command, make sure that you have run ``workon largo-umbrella``, or the name of the Python virtualenv you are using. When run, ``workon`` will prefix your prompt:
 
 	you@computer:~$ workon largo
 	(largo-umbrella)you@computer:~$
