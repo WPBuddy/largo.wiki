@@ -40,15 +40,15 @@ post type.
 **Usage:** ::
 
 function gijn_additional_networks( $networks ) {
-		if ( of_get_option( 'listserv_link' ) ) {
-			$gijn_networks = array( 
-				'listserv' => 'Join The GIJN Listserv'
-			);
-			$networks = array_merge( $networks, $gijn_networks );
-		}
-		return $networks;
-	}
-	add_filter( 'largo_additional_networks', 'gijn_additional_networks' );
+if ( of_get_option( 'listserv_link' ) ) {
+$gijn_networks = array( 
+'listserv' => 'Join The GIJN Listserv'
+);
+$networks = array_merge( $networks, $gijn_networks );
+}
+return $networks;
+}
+add_filter( 'largo_additional_networks', 'gijn_additional_networks' );
 
 filter: **largo_archive_{$post_type}_title**
 
