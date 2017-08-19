@@ -1,1 +1,1 @@
-Bug Reports and Feature Requests
+Our preferred way for you to submit bug reports, requests for new features or even questions about how things work in Largo is by [opening a new issue on the Largo Github repository](https://github.com/INN/Largo/issues).
