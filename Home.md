@@ -21,9 +21,8 @@ Twitter: http://twitter.com/largoproject
 
 Mailing List: http://eepurl.com/yu0bT
 
-[Developer Docs](https://github.com/INN/largo/wiki)
-
 ## For Developers
+* [Developer Docs](https://github.com/INN/largo/wiki)
 * [For Developers](https://github.com/INN/largo/wiki/For-Developers)
 * [Overview](https://github.com/INN/largo/wiki/Overview)
 * [Setting up a development environment](https://github.com/INN/largo/wiki/Setting-up-a-development-environment)
