@@ -1,0 +1,1 @@
+About the inc/ directory
