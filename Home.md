@@ -1,7 +1,7 @@
 Welcome to the Largo Project
 ============================
 
-`Largo <http://largoproject.org>`_ is a responsive WordPress starter/parent theme built specifically with the needs of news publishers in mind and is built and maintained by the news apps and technology team at the `Institute for Nonprofit News (INN) <http://nerds.inn.org>`_.
+[Largo](http://largoproject.org) is a responsive WordPress starter/parent theme built specifically with the needs of news publishers in mind and is built and maintained by the news apps and technology team at the [Institute for Nonprofit News (INN)](http://nerds.inn.org).
 
 Questions? Comments? Send us an email at largo@inn.org
 
