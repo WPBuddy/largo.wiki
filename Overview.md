@@ -1,7 +1,7 @@
 Overview
 --------
 
-Project Largo is released as open source software and anyone is welcome to `download or fork the project from our github repository <https://github.com/INN/Largo>`_ and use it as they like.
+Project Largo is released as open source software and anyone is welcome to `download or fork the project from our [github repository](https://github.com/INN/Largo) and use it as they like.
 
 If you use Largo for a project we'd love to hear from you so can we add you to our list of sites using Largo and help get the word out. Send us an email! largo@inn.org
 
