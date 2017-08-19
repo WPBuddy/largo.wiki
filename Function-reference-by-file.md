@@ -1,4 +1,4 @@
-* archive.php
+* [archive.php](archive.php)
 * feed-mailchimp.php
 * functions.php
 * options.php
