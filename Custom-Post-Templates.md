@@ -1,4 +1,4 @@
-Largo allows you to select between three default templates to use for posts and pages on your site. This default is set from the Appearance > Theme Options > Layout tab under the “Single Article Template” heading.
+Largo allows you to select between three default templates to use for posts and pages on your site. This default is set from the **Appearance > Theme Options > Layout** tab under the “Single Article Template” heading.
 
 One Column (Standard Layout) is a new default article template in Largo version 0.4 that focuses on readability, reduces distractions and allows for beautiful presentation of visual elements within a story with a large “hero” section at the top of the article for featured media (photo, video, slideshow or embedded media).
 Two Columns (Classic Layout) is the previous article template from Largo version 0.3 and before which features a content area on the left and a sidebar on the right.
