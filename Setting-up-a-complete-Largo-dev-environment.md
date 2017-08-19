@@ -112,12 +112,12 @@ Setting up Largo and WordPress
 	1. ``cd`` to the top level of your project, on the same level as the tools/ directory where INN/deploy-tools was installed.
 	2. Find the version number of [the latest release of WordPress](https://github.com/WordPress/WordPress/tags) and use its number in the following command
 
-		fab wp.install:4.2.2
+			fab wp.install:4.2.2
 
 
 	3. In the computer setup section above, you installed Vagrant. Now, create the virtual machine:
 
-		vagrant up
+			vagrant up
 
 
 	4. While you're waiting, why not stand up, stretch, and make a cup of tea? Downloading the virtual machine disk image and provisioning it will take a while.In that time, it downloads the image of a Ubuntu Linux system, installs the MySQL and PHP servers, along with all of the most recent updates, and configures it just so that all the Fabric commands work.
