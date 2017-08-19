@@ -21,17 +21,14 @@ Twitter: http://twitter.com/largoproject
 
 Mailing List: http://eepurl.com/yu0bT
 
-.. _dev-docs:
+[Developer Docs](https://github.com/INN/largo/wiki)
 
-For Developers
---------------
+## For Developers
+* [For Developers](https://github.com/INN/largo/wiki/For-Developers)
+   * [Overview](https://github.com/INN/largo/wiki/Overview)
 
-.. toctree::
-    :maxdepth: 3
 
-    developers/index
-    developers/constants
-    feedback
+
 
 User Forum: http://support.largoproject.org/support/discussions
 
