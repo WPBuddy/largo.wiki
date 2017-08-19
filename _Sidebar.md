@@ -7,6 +7,7 @@
 - [[Child Themes]]
      - [[What is a child theme?]]
      - [[Why should you use a child theme?]]
+     - [[Using Child Themes]]
 - [[Custom Post Templates]]
 - [[Technical Notes]]
      - [[About the inc/ directory]]
