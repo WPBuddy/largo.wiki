@@ -8,7 +8,6 @@ _If you're using Largo and would like your site added to this list, please conta
 * http://birminghamwatch.org/
 ## CA
 * http://voiceofoc.org
-* http://voicesofmontereybay.org/
 ## CO
 * http://aspenjournalism.org
 ## CT
