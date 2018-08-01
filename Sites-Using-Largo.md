@@ -8,6 +8,8 @@ _If you're using Largo and would like your site added to this list, please conta
 
 ### AL
 * http://birminghamwatch.org/
+### AZ
+* http://missingfrommexico.com/
 ### CA
 * http://voiceofoc.org
 * http://www.sanjoseinside.com/
@@ -40,6 +42,7 @@ _If you're using Largo and would like your site added to this list, please conta
 * http://www.jamaicaplainnews.com/
 * http://www.watertownmanews.com/
 * http://Worcester.ma
+* https://nonprofitquarterly.org/
 ### MD
 * http://marylandreporter.com
 ### MI
@@ -108,3 +111,9 @@ _If you're using Largo and would like your site added to this list, please conta
 * https://cn.gijn.org/
 * http://svoboda-news.com/svwp/
 * https://theopenmic.co/
+* https://www.correspondent-at-large.com/
+* http://www.bananamarepublic.com/
+* https://www.thepublicrecord.ca/
+* http://projourno.org/
+* http://www.regenerationinternational.org/
+* http://urgence-democratique.fr/
