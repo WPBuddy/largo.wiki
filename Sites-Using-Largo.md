@@ -52,6 +52,7 @@ _If you're using Largo and would like your site added to this list, please conta
 * https://www.tcdailyplanet.net/
 * https://energynews.us/
 * https://fresh-energy.org/
+* https://www.workdayminnesota.org/
 ### MO
 * http://40southnews.com/
 ### MS
